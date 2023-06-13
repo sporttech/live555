@@ -529,7 +529,7 @@ void QuickTimeFileSink
 
     SubsessionIOState* ioState = (SubsessionIOState*)clientData;
 
-    if (false) {
+    if (/* DISABLES CODE */ (false)) {
         static struct timeval _start = {0};
         static long start = 0;
         if (_start.tv_sec == 0) {

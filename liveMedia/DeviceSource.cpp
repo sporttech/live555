@@ -79,13 +79,13 @@ void DeviceSource::doGetNextFrame() {
   // This function is called (by our 'downstream' object) when it asks for new data.
 
   // Note: If, for some reason, the source device stops being readable (e.g., it gets closed), then you do the following:
-  if (0 /* the source stops being readable */ /*%%% TO BE WRITTEN %%%*/) {
+    if (/* DISABLES CODE */ (0) /* the source stops being readable */ /*%%% TO BE WRITTEN %%%*/) {
     handleClosure();
     return;
   }
 
   // If a new frame of data is immediately available to be delivered, then do this now:
-  if (0 /* a new frame of data is immediately available to be delivered*/ /*%%% TO BE WRITTEN %%%*/) {
+    if (/* DISABLES CODE */ (0) /* a new frame of data is immediately available to be delivered*/ /*%%% TO BE WRITTEN %%%*/) {
     deliverFrame();
   }
 
